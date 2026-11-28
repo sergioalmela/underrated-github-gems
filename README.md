@@ -12,15 +12,13 @@ Whether you're a developer, designer, hacker, or curious explorer — this list 
 
 > 👇 Our **Top 3 GitHub Gems** for:
 
-### 📅 October 2026
-
-**Reviewed October 4, 2026** — see the [October edition](./2026/10.md) for details and verification snapshots.
+### 📅 November 2026
 
 | Rank | Project | Description | Language | Category |
 |------|---------|-------------|----------| ---------|
-| 🥇 1 | [`procedural-pixel-creatures`](https://github.com/idlerunner00/procedural-pixel-creatures) | Procedural creature genetics and animation workshop for Godot | C# | Procedural Art |
-| 🥈 2 | [`filesql`](https://github.com/nao1215/filesql) | Query CSV, JSON, Parquet, and spreadsheets through SQLite in Go | Go | Data Tools |
-| 🥉 3 | [`hypeman`](https://github.com/kernel/hypeman) | Run OCI workloads in VMs through several hypervisor backends | Go | Virtualization |
+| 🥇 1 | [`dalibre`](https://github.com/djyde/dalibre) | Fast native e-book library that reads and writes calibre libraries | Go | E-Books |
+| 🥈 2 | [`plonge`](https://github.com/mattt/plonge) | Find and safely delete developer caches before your disk fills up | Go | Developer Tools |
+| 🥉 3 | [`dettato`](https://github.com/kobimusic/dettato) | Open multi-instrument audio-to-MIDI transcriber | Python | Music AI |
 
 ---
 
@@ -28,16 +26,15 @@ Whether you're a developer, designer, hacker, or curious explorer — this list 
 
 | Project | Description | Language |
 |---------|-------------|----------|
-| [`hairline`](https://github.com/lucasmarkes/hairline) | Interactive isometric line figures for React and the DOM | TypeScript |
-| [`rare`](https://github.com/zix99/rare) | Live log histograms, tables, heatmaps, and numerical summaries in the terminal | Go |
+| [`ztd-charts`](https://github.com/Junhan2/ztd-charts) | 47 animated, accessible React charts in pure SVG | TypeScript |
+| [`mixbar`](https://github.com/lishuangqiang/mixbar) | Per-app volume mixer for the macOS menu bar, no audio driver | Swift |
+| [`xj-scanner`](https://github.com/MZULALI/xj-scanner) | Read a 1991–95 Jeep's engine computer with a $3 Arduino Nano | Python |
 
 ---
 
 ## 📚 Archive
 
 Every month gets its own page with **details** and **why it’s a gem**.
-
-March–September 2026 were backfilled on October 4 using README snapshots from the relevant months. New editions include dated star counts, licenses, source links, and maintenance checks. October covers discoveries through October 4.
 
 | Month | Link |
 |-------|------|
@@ -57,6 +54,7 @@ March–September 2026 were backfilled on October 4 using README snapshots from 
 | 📅 August 2026 | [`/2026/08.md`](./2026/08.md) |
 | 📅 September 2026 | [`/2026/09.md`](./2026/09.md) |
 | 📅 October 2026 | [`/2026/10.md`](./2026/10.md) |
+| 📅 November 2026 | [`/2026/11.md`](./2026/11.md) |
 
 ---
 
@@ -69,8 +67,6 @@ We look for:
 - Great documentation or clean UX
 - Actively maintained and usable
 
-Star counts and maintenance status change; archive pages retain their original selections. The March–October 2026 editions record checks as of October 4, 2026.
-
 No low-effort projects. No abandoned ideas. Just pure dev joy.
 
 ---
@@ -80,9 +76,9 @@ No low-effort projects. No abandoned ideas. Just pure dev joy.
 If your project was featured as a Hidden Gem, add this badge to your README:
 
   ```markdown
-  [![Hidden Gem of the Month](https://img.shields.io/badge/🚀%20Hidden%20Gem-October%202026-blueviolet?style=for-the-badge)](https://github.com/sergioalmela/underrated-github-gems)
+  [![Hidden Gem of the Month](https://img.shields.io/badge/🚀%20Hidden%20Gem-November%202026-blueviolet?style=for-the-badge)](https://github.com/sergioalmela/underrated-github-gems)
   ```
-  [![Hidden Gem of the Month](https://img.shields.io/badge/🚀%20Hidden%20Gem-October%202026-red?style=for-the-badge)](https://github.com/sergioalmela/underrated-github-gems)
+  [![Hidden Gem of the Month](https://img.shields.io/badge/🚀%20Hidden%20Gem-November%202026-red?style=for-the-badge)](https://github.com/sergioalmela/underrated-github-gems)
 
 ---
 
